@@ -1,0 +1,966 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|d:\\prashant_naik project(ty)\\cafe website p\\cafe website\\cafe website\\ordersuccess.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\ordersuccess.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\razorpaypayment.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\razorpaypayment.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\razorpaypayment.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\razorpaypayment.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\checkout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\checkout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\checkout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\checkout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\manageattendance.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\manageattendance.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\feedback.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\feedback.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\master.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\master.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\customerfeedback.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\customerfeedback.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\master.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\master.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\vieworder.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\vieworder.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\customerfeedback.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\customerfeedback.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\accessdenied.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\accessdenied.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\accessdenied.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\accessdenied.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\managestaff.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\managestaff.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\managestaff.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\managestaff.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\adminlogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\adminlogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\adminlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\adminlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\adminmaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\adminmaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\contact.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\contact.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\replyfeedback.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\replyfeedback.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\customerfeedback.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\customerfeedback.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\reports.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\reports.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\reports.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\reports.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\feedback.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\feedback.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\ordersuccess.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\ordersuccess.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\orders.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\orders.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\suppliers.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\suppliers.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\orders.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\orders.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\suppliers.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\suppliers.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\adminmaster.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\adminmaster.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\payment.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\payment.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\manageproducts.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\manageproducts.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\payment.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\payment.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\staffsalaryhistory.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\staffsalaryhistory.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\menu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\menu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\menu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\menu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\manageproducts.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\manageproducts.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\users.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\users.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\carthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\carthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\manageattendance.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\manageattendance.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\forgotpassword.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\forgotpassword.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\users.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\users.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\cart.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\cart.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\master.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\master.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\registration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\registration.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\registration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\registration.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\cafe website\\forgotpassword.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F86E8AF0-9031-4614-9C5C-F72E188AD148}|Cafe Website\\Cafe Website.csproj|solutionrelative:cafe website\\forgotpassword.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Checkout.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Checkout.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\Checkout.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Checkout.aspx",
+              "RelativeToolTip": "Cafe Website\\Checkout.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-14T13:41:20.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Checkout.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Checkout.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Checkout.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Checkout.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\Checkout.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:42:25.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RazorpayPayment.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\RazorpayPayment.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\RazorpayPayment.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\RazorpayPayment.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\RazorpayPayment.aspx.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T04:43:49.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RazorpayPayment.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\RazorpayPayment.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\RazorpayPayment.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\RazorpayPayment.aspx",
+              "RelativeToolTip": "Cafe Website\\RazorpayPayment.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-19T04:43:20.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderSuccess.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\OrderSuccess.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\OrderSuccess.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\OrderSuccess.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\OrderSuccess.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T04:31:32.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ManageAttendance.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ManageAttendance.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\ManageAttendance.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ManageAttendance.aspx",
+              "RelativeToolTip": "Cafe Website\\ManageAttendance.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-18T10:43:59.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Login.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Login.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\Login.aspx.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:29:16.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Login.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\Login.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Login.aspx",
+              "RelativeToolTip": "Cafe Website\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T11:45:36.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Master.master.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Master.master.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Master.master.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Master.master.cs",
+              "RelativeToolTip": "Cafe Website\\Master.master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:03:13.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerFeedback.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\CustomerFeedback.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\CustomerFeedback.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\CustomerFeedback.aspx",
+              "RelativeToolTip": "Cafe Website\\CustomerFeedback.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-21T20:25:11.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Feedback.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Feedback.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\Feedback.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Feedback.aspx",
+              "RelativeToolTip": "Cafe Website\\Feedback.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-21T17:14:16.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "About.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\About.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\About.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\About.aspx",
+              "RelativeToolTip": "Cafe Website\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-15T17:08:20.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Master.master",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Master.master",
+              "RelativeDocumentMoniker": "Cafe Website\\Master.master",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Master.master",
+              "RelativeToolTip": "Cafe Website\\Master.master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T11:58:39.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Contact.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Contact.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\Contact.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Contact.aspx",
+              "RelativeToolTip": "Cafe Website\\Contact.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-21T19:45:23.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CustomerFeedback.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\CustomerFeedback.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\CustomerFeedback.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\CustomerFeedback.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\CustomerFeedback.aspx.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T17:21:53.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ViewOrder.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ViewOrder.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\ViewOrder.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ViewOrder.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\ViewOrder.aspx.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:11:39.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AccessDenied.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AccessDenied.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\AccessDenied.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AccessDenied.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\AccessDenied.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T19:18:53.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AccessDenied.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AccessDenied.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\AccessDenied.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AccessDenied.aspx",
+              "RelativeToolTip": "Cafe Website\\AccessDenied.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-17T19:23:05.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ManageStaff.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ManageStaff.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\ManageStaff.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ManageStaff.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\ManageStaff.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T18:14:20.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ManageStaff.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ManageStaff.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\ManageStaff.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ManageStaff.aspx",
+              "RelativeToolTip": "Cafe Website\\ManageStaff.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-17T18:13:20.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminLogin.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AdminLogin.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\AdminLogin.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AdminLogin.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\AdminLogin.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:39:53.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminLogin.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AdminLogin.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\AdminLogin.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AdminLogin.aspx",
+              "RelativeToolTip": "Cafe Website\\AdminLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T15:39:50.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdminMaster.master",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AdminMaster.master",
+              "RelativeDocumentMoniker": "Cafe Website\\AdminMaster.master",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AdminMaster.master",
+              "RelativeToolTip": "Cafe Website\\AdminMaster.master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T18:43:21.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Contact.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Contact.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Contact.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Contact.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\Contact.aspx.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T19:48:39.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ReplyFeedback.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ReplyFeedback.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\ReplyFeedback.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ReplyFeedback.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\ReplyFeedback.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T19:34:55.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Reports.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Reports.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\Reports.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Reports.aspx",
+              "RelativeToolTip": "Cafe Website\\Reports.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-20T18:10:41.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CustomerFeedback.aspx.designer.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\CustomerFeedback.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\CustomerFeedback.aspx.designer.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\CustomerFeedback.aspx.designer.cs",
+              "RelativeToolTip": "Cafe Website\\CustomerFeedback.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T20:21:17.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Reports.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Reports.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Reports.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Reports.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\Reports.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:11:43.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AdminDashboard.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AdminDashboard.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\AdminDashboard.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AdminDashboard.aspx",
+              "RelativeToolTip": "Cafe Website\\AdminDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T18:10:27.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AdminDashboard.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AdminDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\AdminDashboard.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AdminDashboard.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\AdminDashboard.aspx.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T18:11:02.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderSuccess.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\OrderSuccess.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\OrderSuccess.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\OrderSuccess.aspx",
+              "RelativeToolTip": "Cafe Website\\OrderSuccess.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-18T04:30:25.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Orders.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Orders.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\Orders.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Orders.aspx",
+              "RelativeToolTip": "Cafe Website\\Orders.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-12T04:07:31.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Feedback.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Feedback.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Feedback.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Feedback.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\Feedback.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T17:15:03.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Orders.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Orders.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Orders.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Orders.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\Orders.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:18:22.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AdminMaster.master.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AdminMaster.master.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\AdminMaster.master.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\AdminMaster.master.cs",
+              "RelativeToolTip": "Cafe Website\\AdminMaster.master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T18:44:06.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Suppliers.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Suppliers.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\Suppliers.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Suppliers.aspx",
+              "RelativeToolTip": "Cafe Website\\Suppliers.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-20T12:03:23.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Suppliers.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Suppliers.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Suppliers.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Suppliers.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\Suppliers.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:03:59.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Payment.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Payment.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\Payment.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Payment.aspx",
+              "RelativeToolTip": "Cafe Website\\Payment.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-18T19:07:45.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ManageProducts.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ManageProducts.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\ManageProducts.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ManageProducts.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\ManageProducts.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T18:16:58.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Payment.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Payment.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Payment.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Payment.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\Payment.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T19:08:19.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Menu.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Menu.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\Menu.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Menu.aspx",
+              "RelativeToolTip": "Cafe Website\\Menu.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-12T14:00:48.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Menu.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Menu.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Menu.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Menu.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\Menu.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T14:01:06.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "StaffSalaryHistory.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\StaffSalaryHistory.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\StaffSalaryHistory.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\StaffSalaryHistory.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\StaffSalaryHistory.aspx.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T18:39:38.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ManageProducts.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ManageProducts.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\ManageProducts.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ManageProducts.aspx",
+              "RelativeToolTip": "Cafe Website\\ManageProducts.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T18:16:13.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Users.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Users.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\Users.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Users.aspx",
+              "RelativeToolTip": "Cafe Website\\Users.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-15T14:00:40.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\CartItem.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\CartItem.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\CartItem.cs",
+              "RelativeToolTip": "Cafe Website\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T17:58:55.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CartHelper.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\CartHelper.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\CartHelper.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\CartHelper.cs",
+              "RelativeToolTip": "Cafe Website\\CartHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T18:00:17.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Cart.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Cart.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Cart.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Cart.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\Cart.aspx.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T14:06:25.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ManageAttendance.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ManageAttendance.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\ManageAttendance.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ManageAttendance.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\ManageAttendance.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T10:47:48.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Default.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\Default.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Default.aspx",
+              "RelativeToolTip": "Cafe Website\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-17T13:52:16.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ForgotPassword.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ForgotPassword.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\ForgotPassword.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ForgotPassword.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\ForgotPassword.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:07:52.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Users.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Users.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Users.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Users.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\Users.aspx.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAcwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:01:17.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Cart.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Cart.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\Cart.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Cart.aspx",
+              "RelativeToolTip": "Cafe Website\\Cart.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-12T14:05:19.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Cart.aspx.designer.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Cart.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Cart.aspx.designer.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Cart.aspx.designer.cs",
+              "RelativeToolTip": "Cafe Website\\Cart.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T18:53:30.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Master.master.designer.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Master.master.designer.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Master.master.designer.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Master.master.designer.cs",
+              "RelativeToolTip": "Cafe Website\\Master.master.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T19:02:08.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ForgotPassword.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ForgotPassword.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\ForgotPassword.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\ForgotPassword.aspx",
+              "RelativeToolTip": "Cafe Website\\ForgotPassword.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T12:07:04.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Registration.aspx.cs",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Registration.aspx.cs",
+              "RelativeDocumentMoniker": "Cafe Website\\Registration.aspx.cs",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Registration.aspx.cs",
+              "RelativeToolTip": "Cafe Website\\Registration.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T11:40:40.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Web.config",
+              "RelativeDocumentMoniker": "Cafe Website\\Web.config",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Web.config",
+              "RelativeToolTip": "Cafe Website\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-11T12:26:08.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Registration.aspx",
+              "DocumentMoniker": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Registration.aspx",
+              "RelativeDocumentMoniker": "Cafe Website\\Registration.aspx",
+              "ToolTip": "D:\\Prashant_Naik Project(TY)\\Cafe Website P\\Cafe Website\\Cafe Website\\Registration.aspx",
+              "RelativeToolTip": "Cafe Website\\Registration.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T11:39:23.993Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

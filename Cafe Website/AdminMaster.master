@@ -1,0 +1,376 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="AdminMaster.master.cs" Inherits="AdminMaster" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <title>Cafe Delight Admin</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+            background: #f4f4f4;
+        }
+
+        /* --------------------------
+           FIXED HEADER
+        --------------------------- */
+       .admin-topbar {
+    position: fixed;
+    top: 0;
+    left: 0px;
+    right: 0;
+    height: 70px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    z-index: 1000;   /* ABOVE sidebar */
+}
+
+
+
+
+.admin-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: #2b1d17;
+}
+
+.admin-user {
+    font-weight: 600;
+    color: #555;
+}
+
+
+        .nav-left {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .logo-text {
+            font-size: 22px;
+            font-weight: 800;
+        }
+
+        
+        .nav-center {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .nav-center a {
+            margin-right: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            color: black;
+        }
+
+        .nav-right {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .cart-icon {
+    position: relative;
+    font-size: 22px;
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+}
+
+.cart-count {
+    position: absolute;
+    top: -6px;
+    right: -10px;
+    background: red;
+    color: black;
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.login-link {
+    text-decoration: none;
+    font-weight: 600;
+    color: black;
+}
+.login-link {
+    text-decoration: none;
+    font-weight: 600;
+    color: black;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.login-link i {
+    font-size: 16px;
+}
+/* MAIN ADMIN CONTENT */
+.admin-main {
+    margin-left: 260px;              /* sidebar width */
+    padding: 100px;
+    min-height: 100vh;
+    background: #f8f6f3;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;             /* 🔥 center cards */
+}
+
+/* LIMIT CONTENT WIDTH */
+.admin-main > * {
+    width: 100%;
+    max-width: 1100px;               /* 🔥 removes empty space */
+}
+
+      /* ==========================
+   ADMIN SIDEBAR
+========================== */
+
+.sidebar {
+    width: 260px;
+    position: fixed;
+    top: 70px;                 /* BELOW top bar */
+    left: 0;
+    height: calc(100vh - 70px);
+    background: linear-gradient(180deg, #2b1d17, #1f140f);
+    padding: 20px 15px;
+    box-shadow: 4px 0 20px rgba(0,0,0,0.25);
+    z-index: 900;              /* BELOW header */
+}
+
+
+.sidebar h2 {
+    color: #f1b800;
+    font-size: 22px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* menu links */
+.sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    padding: 14px 16px;
+    margin-bottom: 8px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #e6d3b3;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.25s ease;
+}
+
+/* icon style */
+.sidebar a i {
+    font-size: 16px;
+    width: 20px;
+    text-align: center;
+    color: #f1b800;
+}
+
+/* hover */
+.sidebar a:hover {
+    background: rgba(241,184,0,0.15);
+    color: #fff;
+    transform: translateX(4px);
+}
+
+/* active */
+.sidebar a.active {
+    background: linear-gradient(135deg, #f1b800, #c29562);
+    color: #2b1d17;
+    box-shadow: 0 6px 18px rgba(241,184,0,0.5);
+}
+
+.sidebar a.active i {
+    color: #2b1d17;
+}
+
+/* logout button */
+.sidebar .logout {
+    margin-top: 30px;
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+    color: #fff;
+    justify-content: center;
+}
+
+.sidebar .logout i {
+    color: #fff;
+}
+
+.sidebar .logout:hover {
+    transform: none;
+    box-shadow: 0 6px 18px rgba(255,75,43,0.5);
+}
+
+
+        /* --------------------------
+             PAGE CONTENT
+        --------------------------- */
+       
+       .main-content {
+          margin-left: 260px;     /* sidebar width */
+          margin-top: 70px;       /* topbar height */
+          padding: 30px;
+          background: #f8f5f2;
+          min-height: calc(100vh - 70px);
+          position: relative;
+          z-index: 1;
+       }
+     
+    .card {
+        background:#fff;
+        padding:20px;
+        border-radius:12px;
+        width:420px;
+    }
+
+    .input {
+        width:100%;
+        padding:10px;
+        margin-bottom:10px;
+    }
+
+    .btn {
+        background:#f4b400;
+        border:none;
+        padding:10px;
+        width:100%;
+        border-radius:8px;
+        font-weight:600;
+    }
+
+    .btn-green { background:#4CAF50; color:white; }
+    .btn-red { background:#F44336; color:white; }
+
+    .table {
+        width:100%;
+        background:white;
+        border-radius:12px;
+    }
+
+
+
+
+
+       
+
+
+        /* --------------------------
+                FOOTER
+        --------------------------- */
+        .footer {
+            background: #2b1d17;
+            color: white;
+            padding: 40px 40px 20px;
+            margin-left: 260px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .footer-col {
+            width: 250px;
+            margin-bottom: 20px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 10px;
+            font-size: 14px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+        }
+
+    </style>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+
+       
+       <!-- SIDEBAR -->
+<div class="sidebar">
+
+    
+
+    <a href="AdminDashboard.aspx" class="active">
+        <i class="fa fa-chart-line"></i> Dashboard
+    </a>
+
+    <a href="Users.aspx">
+        <i class="fa fa-users"></i> Manage Users
+    </a>
+
+    <a href="ManageStaff.aspx">
+        <i class="fa fa-user-tie"></i> Manage Staff
+    </a>
+
+    <a href="ManageProducts.aspx">
+        <i class="fa fa-mug-hot"></i> Manage Menu Items
+    </a>
+
+    <a href="Orders.aspx">
+        <i class="fa fa-shopping-cart"></i> Manage Orders
+    </a>
+
+    <a href="SupplierOrders.aspx">
+        <i class="fa fa-truck"></i> Supplier Orders
+    </a>
+
+    <a href="Suppliers.aspx">
+        <i class="fa fa-box"></i> Supplier Management
+    </a>
+
+    <a href="Reports.aspx">
+        <i class="fa fa-chart-pie"></i> Reports
+    </a>
+
+    <a href="Feedback.aspx">
+        <i class="fa fa-comments"></i> Feedback
+    </a>
+
+    <a href="Home.aspx" class="logout">
+        <i class="fa fa-sign-out-alt"></i> Logout
+    </a>
+
+</div>
+
+        <div class="admin-topbar">
+    <span class="admin-title">Cafe Delight — Admin Panel</span>
+   
+       
+    </span>
+</div>
+
+
+
+
+        <!-- MAIN CONTENT -->
+      <div class="admin-main">
+    <asp:ContentPlaceHolder ID="AdminContent" runat="server" />
+</div>
+
+
+
+      
+    </form>
+</body>
+</html>
